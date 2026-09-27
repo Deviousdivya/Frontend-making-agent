@@ -1,0 +1,6 @@
+{
+  "name": "Frontend Cloning Agent",
+  "description": "AI-powered frontend website cloning agent that analyzes public URLs, recreates modern responsive interfaces, and refines them via natural language instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
